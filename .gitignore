@@ -27,3 +27,14 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+# Flutter/Dart
+.dart_tool/
+.build/
+.packages
+.pub-cache/
+.pub/
+.idea/
+.vscode/
+ios/Flutter/Flutter.framework/
+*.iml
+
