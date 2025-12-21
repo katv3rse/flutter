@@ -109,8 +109,9 @@ class HomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: Colors.deepPurple,
+        backgroundColor: Colors.yellow,
         title: const Text("Welcome"),
+        automaticallyImplyLeading: false,
       ),
       body: Center(
         child: Column(
@@ -124,7 +125,7 @@ class HomeScreen extends StatelessWidget {
 
             ElevatedButton(
               onPressed: () {
-                Navigator.pop(context); // Back to login
+                Navigator.pop (context); // Back to login
               },
               style: ElevatedButton.styleFrom(
                 backgroundColor: Colors.pinkAccent,

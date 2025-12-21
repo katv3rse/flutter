@@ -10,7 +10,7 @@
 		</data>
 		<key>flutter_assets/AssetManifest.bin</key>
 		<data>
-		HyVz8d+W4gurx+stlAWVZsrqJkI=
+		1fOKidmtfIAl54M9nOwyXYha3ZQ=
 		</data>
 		<key>flutter_assets/FontManifest.json</key>
 		<data>
@@ -23,6 +23,10 @@
 		<key>flutter_assets/NativeAssetsManifest.json</key>
 		<data>
 		re4p7E8rPLLsN+wzaPN/+AVpXTY=
+		</data>
+		<key>flutter_assets/assets/1.png</key>
+		<data>
+		C0GQ9gaJWVLa0pBsz8w5isQti6Q=
 		</data>
 		<key>flutter_assets/assets/images.png</key>
 		<data>
@@ -38,7 +42,7 @@
 		</data>
 		<key>flutter_assets/kernel_blob.bin</key>
 		<data>
-		uY6mBIU+7EAu1ijoSisCOUcnkvU=
+		hh+vHuCJClK9jqpY8Slrcz37SKc=
 		</data>
 		<key>flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf</key>
 		<data>
@@ -63,7 +67,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Ael/1+X0ELr6UnUl3Z/4wzZxOWdqyzTSkg1nq1kMrMo=
+			dA4HVPw6NF4+nL0XqzD3BpkIe4Cw83cPN9IuuUQ8XRE=
 			</data>
 		</dict>
 		<key>flutter_assets/FontManifest.json</key>
@@ -85,6 +89,13 @@
 			<key>hash2</key>
 			<data>
 			lUijHkoEgTXB2U+Rkyi/tirix7s8q5ZVfHlB2ql3dss=
+			</data>
+		</dict>
+		<key>flutter_assets/assets/1.png</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			3TrvhSiVingJiYRO2IseL8dC4tqVlneNmcJ7aHaplcc=
 			</data>
 		</dict>
 		<key>flutter_assets/assets/images.png</key>
@@ -112,7 +123,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			gicpUvIpkBruq4mN7a7xzMwYzq3J3oCdFIcSf7j7W9g=
+			7QMO3nqkroKPjCw+OWj0DasaBK8I8Sh/ofcVyoofU7E=
 			</data>
 		</dict>
 		<key>flutter_assets/packages/cupertino_icons/assets/CupertinoIcons.ttf</key>
