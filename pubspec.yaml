@@ -1,0 +1,35 @@
+name: online_examm
+description: "A new Flutter project."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  pdf: ^3.10.8
+  open_filex: ^4.4.0
+  syncfusion_flutter_pdfviewer: ^24.2.9
+  cupertino_icons: ^1.0.8
+  provider: ^6.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/fonts/
+
+  # OPTIONAL (not required for pdf package, but okay to keep)
+  fonts:
+    - family: NotoSansDevanagari
+      fonts:
+        - asset: assets/fonts/NotoSansDevanagari-Regular.ttf
